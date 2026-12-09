@@ -1,6 +1,8 @@
 # GMM-Java
 
 FUNCIONALIDADES
+
+
 MÓDULO 1 - INFORMACIÓN DEL SISTEMA
 Muestra información del equipo y del entorno de ejecución.
 
